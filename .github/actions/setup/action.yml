@@ -1,0 +1,15 @@
+name: Preparar entorno
+description: Instala Node.js y las dependencias del proyecto
+
+runs:
+  using: composite
+  steps:
+    - name: Instalar Node.js
+      uses: actions/setup-node@v7
+      with:
+        node-version-file: .nvmrc
+        cache: npm
+
+    - name: Instalar dependencias
+      run: npm ci
+      shell: bash

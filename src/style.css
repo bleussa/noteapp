@@ -1,0 +1,65 @@
+body {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: system-ui, sans-serif;
+  color: #333;
+  background: #f4f4f1;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+#add {
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 4px;
+  color: #fff;
+  background: #333;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+article {
+  display: flex;
+  flex-direction: column;
+  height: 200px;
+  padding: 8px 12px 12px;
+  background: #ffe97a;
+  box-shadow: 0 2px 4px #0002;
+}
+
+article button {
+  align-self: flex-end;
+  padding: 0 4px;
+  border: 0;
+  font-size: 20px;
+  background: none;
+}
+
+textarea {
+  flex: 1;
+  border: 0;
+  outline: 0;
+  resize: none;
+  font: inherit;
+  background: none;
+}
